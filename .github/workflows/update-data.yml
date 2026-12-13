@@ -1,0 +1,42 @@
+name: Update daily datasets
+
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest datasets from traql.io
+        run: |
+          mkdir -p data
+          curl -fsSL https://traql.io/data/usdt-freezes.json -o data/usdt-freezes.json.tmp
+          curl -fsSL https://traql.io/data/sanctioned-summary.json -o data/sanctioned-summary.json.tmp
+          jq -e '.active_total > 0 and .updated_at != ""' data/usdt-freezes.json.tmp >/dev/null
+          jq -e '.total_addresses > 0 and .updated_at != ""' data/sanctioned-summary.json.tmp >/dev/null
+          mv data/usdt-freezes.json.tmp data/usdt-freezes.json
+          mv data/sanctioned-summary.json.tmp data/sanctioned-summary.json
+
+      - name: Update README snapshot
+        run: python3 scripts/update_readme.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DATE=$(jq -r '.updated_at' data/usdt-freezes.json)
+          git config user.name "traql-bot"
+          git config user.email "bot@traql.io"
+          git add data/usdt-freezes.json data/sanctioned-summary.json README.md
+          git commit -m "Update daily datasets (${DATE})"
+          git push

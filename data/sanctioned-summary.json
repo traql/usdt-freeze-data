@@ -1,0 +1,421 @@
+{
+  "name": "Sanctioned cryptocurrency addresses (OFAC SDN, UK Sanctions List, EU FSF)",
+  "url": "https://traql.io/sanctioned-crypto-addresses",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated_at": "2026-12-13",
+  "total_addresses": 1153,
+  "entities_count": 120,
+  "by_list": {
+    "eu_fsf": 10,
+    "ofac_sdn": 1135,
+    "uk_sanctions_list": 65
+  },
+  "by_network": {
+    "bitcoin": 538,
+    "bsc": 125,
+    "ethereum": 131,
+    "tron": 359
+  },
+  "recent_additions": [
+    {
+      "date": "2026-11-19",
+      "list": "OFAC",
+      "entity": "Alexandre Varela Villar",
+      "network": "tron",
+      "address": "TVwLtgUXyDhmcSoQ9x2z9QSua41f8mDFvU",
+      "url": "https://traql.io/address/tron/TVwLtgUXyDhmcSoQ9x2z9QSua41f8mDFvU"
+    },
+    {
+      "date": "2026-11-06",
+      "list": "OFAC",
+      "entity": "1380079 BC Ltd",
+      "network": "tron",
+      "address": "THauYJJEaFGLpEknoKnYmXmT5TCeQGKjDE",
+      "url": "https://traql.io/address/tron/THauYJJEaFGLpEknoKnYmXmT5TCeQGKjDE"
+    },
+    {
+      "date": "2026-11-06",
+      "list": "OFAC",
+      "entity": "1380079 BC Ltd",
+      "network": "tron",
+      "address": "TJT3JZKJWVHVkKRKSmWmg5UYHhAqBM7mfP",
+      "url": "https://traql.io/address/tron/TJT3JZKJWVHVkKRKSmWmg5UYHhAqBM7mfP"
+    },
+    {
+      "date": "2026-11-06",
+      "list": "OFAC",
+      "entity": "1380079 BC Ltd",
+      "network": "tron",
+      "address": "TLyRLCNwBhaXkYak1bTFUYTj72crbgN5Vy",
+      "url": "https://traql.io/address/tron/TLyRLCNwBhaXkYak1bTFUYTj72crbgN5Vy"
+    },
+    {
+      "date": "2026-11-06",
+      "list": "OFAC",
+      "entity": "2397639 Ontario Ltd",
+      "network": "tron",
+      "address": "TW5NEaaoPHXC1rt5PaYgG474gQ49oiZ2F5",
+      "url": "https://traql.io/address/tron/TW5NEaaoPHXC1rt5PaYgG474gQ49oiZ2F5"
+    },
+    {
+      "date": "2026-11-06",
+      "list": "OFAC",
+      "entity": "CCC Inc",
+      "network": "tron",
+      "address": "TCreRMzGspdHNEkqkasejS6xTzqXNkYJJZ",
+      "url": "https://traql.io/address/tron/TCreRMzGspdHNEkqkasejS6xTzqXNkYJJZ"
+    },
+    {
+      "date": "2026-11-06",
+      "list": "OFAC",
+      "entity": "Diverse Trade Inc",
+      "network": "tron",
+      "address": "TJHZswisiMgjioAVpmpMSWXCeQGCPjcTMK",
+      "url": "https://traql.io/address/tron/TJHZswisiMgjioAVpmpMSWXCeQGCPjcTMK"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Boykov Ilya Aleksandrovich Бойков Илья Александрович",
+      "network": "bsc",
+      "address": "0x12ea80238c7d805d003ce793594e92d84a6f4e8d",
+      "url": "https://traql.io/address/bsc/0x12ea80238c7d805d003ce793594e92d84a6f4e8d"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Boykov Ilya Aleksandrovich Бойков Илья Александрович",
+      "network": "ethereum",
+      "address": "0x12ea80238c7d805d003ce793594e92d84a6f4e8d",
+      "url": "https://traql.io/address/ethereum/0x12ea80238c7d805d003ce793594e92d84a6f4e8d"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Boykov Ilya Aleksandrovich Бойков Илья Александрович",
+      "network": "tron",
+      "address": "TQKoDq5aCrWAciiNtete5pDYVN38i4qFN1",
+      "url": "https://traql.io/address/tron/TQKoDq5aCrWAciiNtete5pDYVN38i4qFN1"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Boykov Ilya Aleksandrovich Бойков Илья Александрович",
+      "network": "tron",
+      "address": "TXmrnVgsqCMJncYHTXchuJ5z111BXSj4g3",
+      "url": "https://traql.io/address/tron/TXmrnVgsqCMJncYHTXchuJ5z111BXSj4g3"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Kim Ki Hyok 김 기혁",
+      "network": "bsc",
+      "address": "0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3",
+      "url": "https://traql.io/address/bsc/0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Kim Ki Hyok 김 기혁",
+      "network": "ethereum",
+      "address": "0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3",
+      "url": "https://traql.io/address/ethereum/0xe4c9a7f68b1eba4508f54f07f7378847318dd1a3"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Obertas Vitold Viktorovich Обертас Витольд Викторович",
+      "network": "bsc",
+      "address": "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+      "url": "https://traql.io/address/bsc/0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Obertas Vitold Viktorovich Обертас Витольд Викторович",
+      "network": "ethereum",
+      "address": "0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510",
+      "url": "https://traql.io/address/ethereum/0x761edd5e4546229a0bd35ae99b4d3d01cf4a3510"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Obertas Vitold Viktorovich Обертас Витольд Викторович",
+      "network": "tron",
+      "address": "TCV4qdpTxoMyqkn7sSPeRrXmhH5JFxMvmT",
+      "url": "https://traql.io/address/tron/TCV4qdpTxoMyqkn7sSPeRrXmhH5JFxMvmT"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Obertas Vitold Viktorovich Обертас Витольд Викторович",
+      "network": "tron",
+      "address": "TFksjBcHPYqgAax2USheQuaT1ydRKyZRdg",
+      "url": "https://traql.io/address/tron/TFksjBcHPYqgAax2USheQuaT1ydRKyZRdg"
+    },
+    {
+      "date": "2026-10-28",
+      "list": "OFAC",
+      "entity": "Obertas Vitold Viktorovich Обертас Витольд Викторович",
+      "network": "tron",
+      "address": "TQCBdU4K92oxLAkzwexZpqVZJhmPbtLYMm",
+      "url": "https://traql.io/address/tron/TQCBdU4K92oxLAkzwexZpqVZJhmPbtLYMm"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "CANELON AGUIRRE Anibal Alexander",
+      "network": "tron",
+      "address": "TJjRAn9kLiyh8h6gjBjaYjkfDkskgZfyW9",
+      "url": "https://traql.io/address/tron/TJjRAn9kLiyh8h6gjBjaYjkfDkskgZfyW9"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "Cardenas Arzola Eric Gabriel",
+      "network": "tron",
+      "address": "TCUmMCHQEbFFdGvfdg2LeS64QfzUKP2AgW",
+      "url": "https://traql.io/address/tron/TCUmMCHQEbFFdGvfdg2LeS64QfzUKP2AgW"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "Galeano Bazurto Jose Dario",
+      "network": "tron",
+      "address": "THwbVuBBb26abe5TrAsYUpYz9mhWnBppdz",
+      "url": "https://traql.io/address/tron/THwbVuBBb26abe5TrAsYUpYz9mhWnBppdz"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "Hernandez Guerrero Anthony Wuiliam",
+      "network": "tron",
+      "address": "TBEmt7kPSwAv6NJTYKNdBVW524bUfPwJpJ",
+      "url": "https://traql.io/address/tron/TBEmt7kPSwAv6NJTYKNdBVW524bUfPwJpJ"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "Martinez Armenta Carlos Javier",
+      "network": "tron",
+      "address": "TCifMAMwst3oEJx8GaNfqZw75dkFUa8vjG",
+      "url": "https://traql.io/address/tron/TCifMAMwst3oEJx8GaNfqZw75dkFUa8vjG"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "Martinez Pirona Oscar Leonardo",
+      "network": "tron",
+      "address": "TDxZ1XTZCmqkJJW2eJT362z6omRchJyGBX",
+      "url": "https://traql.io/address/tron/TDxZ1XTZCmqkJJW2eJT362z6omRchJyGBX"
+    },
+    {
+      "date": "2026-09-30",
+      "list": "OFAC",
+      "entity": "Mejia Castillo Alejandro",
+      "network": "tron",
+      "address": "TWJmTGhquvdp1jhBmgeGxBBwefteGZUQYW",
+      "url": "https://traql.io/address/tron/TWJmTGhquvdp1jhBmgeGxBBwefteGZUQYW"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TAkpWPt2JZdiLSkG7ZX2VAQkZQsnGZ1nqh",
+      "url": "https://traql.io/address/tron/TAkpWPt2JZdiLSkG7ZX2VAQkZQsnGZ1nqh"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TBNjCi1d5Ns6ec5aMp28LpfKcX7xTpykAN",
+      "url": "https://traql.io/address/tron/TBNjCi1d5Ns6ec5aMp28LpfKcX7xTpykAN"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TDU61o35UEe5hdB3R16c116DrPSV4kiyKz",
+      "url": "https://traql.io/address/tron/TDU61o35UEe5hdB3R16c116DrPSV4kiyKz"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TEECjwHqVG8sDmM3VtscjuCaRe5p351MU7",
+      "url": "https://traql.io/address/tron/TEECjwHqVG8sDmM3VtscjuCaRe5p351MU7"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TF7LUSoZQyDFxTFzCL11saBHAqMAyPh8dK",
+      "url": "https://traql.io/address/tron/TF7LUSoZQyDFxTFzCL11saBHAqMAyPh8dK"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TG83Fk56S2mycAUMYHZyZp9wMg6DCf4bUn",
+      "url": "https://traql.io/address/tron/TG83Fk56S2mycAUMYHZyZp9wMg6DCf4bUn"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TGSGw4aUeAMNCfD8WqLRLe8ErQiJ1vqghj",
+      "url": "https://traql.io/address/tron/TGSGw4aUeAMNCfD8WqLRLe8ErQiJ1vqghj"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TGcewGsDLy7Fzc66kXXEB8Kh2b6u2XCvnV",
+      "url": "https://traql.io/address/tron/TGcewGsDLy7Fzc66kXXEB8Kh2b6u2XCvnV"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TGjYoJLhfAiD2BRV9hwCeuHhZ54D3gLKTd",
+      "url": "https://traql.io/address/tron/TGjYoJLhfAiD2BRV9hwCeuHhZ54D3gLKTd"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TH1yknksde3pBY3oWVhUxVTbWbLqdafqYT",
+      "url": "https://traql.io/address/tron/TH1yknksde3pBY3oWVhUxVTbWbLqdafqYT"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "THH9JJNbLDN7qs1CyTxJQEjhC9y5FnZUhU",
+      "url": "https://traql.io/address/tron/THH9JJNbLDN7qs1CyTxJQEjhC9y5FnZUhU"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "THifikwE6RtxYNWdcP9CWUjXS8Gh1xBCoa",
+      "url": "https://traql.io/address/tron/THifikwE6RtxYNWdcP9CWUjXS8Gh1xBCoa"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TK3n8pGHvDTcK53mpfeDAMzdwjb22qvFU3",
+      "url": "https://traql.io/address/tron/TK3n8pGHvDTcK53mpfeDAMzdwjb22qvFU3"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TKRNCETxbiMmyyMraCkgdXKdLr1ZkmKxV5",
+      "url": "https://traql.io/address/tron/TKRNCETxbiMmyyMraCkgdXKdLr1ZkmKxV5"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TLHWeZcDmXk6idnaGwsQ9CEmK24KpoGgRM",
+      "url": "https://traql.io/address/tron/TLHWeZcDmXk6idnaGwsQ9CEmK24KpoGgRM"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TM9c5uR2UKwd5fMySgaoYSjphRyi3AjAtc",
+      "url": "https://traql.io/address/tron/TM9c5uR2UKwd5fMySgaoYSjphRyi3AjAtc"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TNwe3WoEX6XrQ5NPAeWPkvpTtdaf27XYxK",
+      "url": "https://traql.io/address/tron/TNwe3WoEX6XrQ5NPAeWPkvpTtdaf27XYxK"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TQhT3QWAbFiy6GEYuBrbK97uP3XVmTpRD8",
+      "url": "https://traql.io/address/tron/TQhT3QWAbFiy6GEYuBrbK97uP3XVmTpRD8"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TR983hNyUNgrNSB1xncG9thZNhgYpbNvSh",
+      "url": "https://traql.io/address/tron/TR983hNyUNgrNSB1xncG9thZNhgYpbNvSh"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TRyQivSkQChryfnYnE1bUmJhnL3TvKUpvS",
+      "url": "https://traql.io/address/tron/TRyQivSkQChryfnYnE1bUmJhnL3TvKUpvS"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TSmcHwvTR27Ao4NN8HhPFCVcPU5aTEqLDt",
+      "url": "https://traql.io/address/tron/TSmcHwvTR27Ao4NN8HhPFCVcPU5aTEqLDt"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TT4WKPQscK7fkxrPj1E9PjZp1HTVBUpoTm",
+      "url": "https://traql.io/address/tron/TT4WKPQscK7fkxrPj1E9PjZp1HTVBUpoTm"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TTWRf2MD6zJ26bS4uKCNrcp84aAr7AmTjm",
+      "url": "https://traql.io/address/tron/TTWRf2MD6zJ26bS4uKCNrcp84aAr7AmTjm"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TThRMUSidD4gQeCnu56cFfCmqS421Nmbu7",
+      "url": "https://traql.io/address/tron/TThRMUSidD4gQeCnu56cFfCmqS421Nmbu7"
+    },
+    {
+      "date": "2026-09-10",
+      "list": "UK",
+      "entity": "XINBI COMPANY LIMITED",
+      "network": "tron",
+      "address": "TTjHn8qNVxazB3UroiekGRPuM2w2GwvNbn",
+      "url": "https://traql.io/address/tron/TTjHn8qNVxazB3UroiekGRPuM2w2GwvNbn"
+    }
+  ]
+}
