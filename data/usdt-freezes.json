@@ -2,20 +2,20 @@
   "name": "USDT addresses frozen by Tether (TRON and Ethereum)",
   "url": "https://traql.io/usdt-freeze-tracker",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "tracking_start": "2026-07-05",
-  "active_total": 11597,
-  "active_tron": 8645,
-  "active_ethereum": 2952,
-  "new_last_30_days": 490,
-  "new_current_month": 231,
+  "active_total": 11612,
+  "active_tron": 8654,
+  "active_ethereum": 2958,
+  "new_last_30_days": 505,
+  "new_current_month": 246,
   "unfrozen_total": 87,
   "daily_30d": [
     {
       "date": "2026-12-16",
-      "tron": 0,
-      "ethereum": 0,
-      "total": 0
+      "tron": 9,
+      "ethereum": 6,
+      "total": 15
     },
     {
       "date": "2026-12-15",
@@ -195,9 +195,9 @@
   "monthly": [
     {
       "month": "2026-12",
-      "tron": 182,
-      "ethereum": 49,
-      "total": 231
+      "tron": 191,
+      "ethereum": 55,
+      "total": 246
     },
     {
       "month": "2026-11",
@@ -237,6 +237,111 @@
     }
   ],
   "latest_freezes": [
+    {
+      "date": "2026-12-16",
+      "network": "ethereum",
+      "address": "0x007b2ac357aea29d3799212891c769072ac619d5",
+      "url": "https://traql.io/address/ethereum/0x007b2ac357aea29d3799212891c769072ac619d5",
+      "tx_url": "https://etherscan.io/tx/0xe13cd66634aa0a7242f5e0b2c019f94f75939400840b6230a6d81f5b126e083c"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "ethereum",
+      "address": "0x28b334181b1e526316e4dd0f02f60766e50fd38e",
+      "url": "https://traql.io/address/ethereum/0x28b334181b1e526316e4dd0f02f60766e50fd38e",
+      "tx_url": "https://etherscan.io/tx/0x0b039930856a81248d811387264cec3da03086bdb4a768807866074f0fcd1138"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "ethereum",
+      "address": "0x48e4b113ed62fd76cf61d5602e3b0bfe1443906d",
+      "url": "https://traql.io/address/ethereum/0x48e4b113ed62fd76cf61d5602e3b0bfe1443906d",
+      "tx_url": "https://etherscan.io/tx/0x8c2f41b25a0189b918d5e512cd22d7d1aa642521a685b286415868fe277c15c4"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "ethereum",
+      "address": "0x60a8110b7144d1bbf50ce0af9f855a2057aae4e8",
+      "url": "https://traql.io/address/ethereum/0x60a8110b7144d1bbf50ce0af9f855a2057aae4e8",
+      "tx_url": "https://etherscan.io/tx/0x8f750c72369b11da969ff3b95ea1b0d081e822188aaf63b6203045ee1357e54d"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "ethereum",
+      "address": "0x873d25a6bd81ce1ae1cbd0746669c81529174032",
+      "url": "https://traql.io/address/ethereum/0x873d25a6bd81ce1ae1cbd0746669c81529174032",
+      "tx_url": "https://etherscan.io/tx/0xc9f1d514ba8a80d2f1040c1c7ca0a8e30e99cf7f3b24445d9d2c7b350389a004"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "ethereum",
+      "address": "0xb606982880f12d59f471c568e127e3a6a6a98683",
+      "url": "https://traql.io/address/ethereum/0xb606982880f12d59f471c568e127e3a6a6a98683",
+      "tx_url": "https://etherscan.io/tx/0xf7a7ff84a1d12d4c1c49c3fa935dd41006ee8f2bca3d3b0e35dc8e4415098d6e"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TCZroLyapapfz532putXbsmLT1oMZtSsTG",
+      "url": "https://traql.io/address/tron/TCZroLyapapfz532putXbsmLT1oMZtSsTG",
+      "tx_url": "https://tronscan.org/#/transaction/da908d879ed08976c55fc91320ee38d6150d24f673bbdb1d16828577bedbe5cd"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TECxSjcJ6YgraCg98VWT2e7bGRh2gK4Swp",
+      "url": "https://traql.io/address/tron/TECxSjcJ6YgraCg98VWT2e7bGRh2gK4Swp",
+      "tx_url": "https://tronscan.org/#/transaction/7eba0878d25e9b2f78336e5544c539ba4b72eb8ddde8689092785a43614aa6d4"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TJ7Th6b5LLQhEpjgLGzuAwGBvUG5c54HxZ",
+      "url": "https://traql.io/address/tron/TJ7Th6b5LLQhEpjgLGzuAwGBvUG5c54HxZ",
+      "tx_url": "https://tronscan.org/#/transaction/2d048c73a53b09157d8625062629c964a1451a9457b1e18f2dd086fa42bba906"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TJLjvcehYHrs1Grb4ixgHrnSMo7FHdY3qm",
+      "url": "https://traql.io/address/tron/TJLjvcehYHrs1Grb4ixgHrnSMo7FHdY3qm",
+      "tx_url": "https://tronscan.org/#/transaction/a7c6ac4973c2aac6f2cf6b44315f82d0a67777f1b93c9ae2ceeb2a5e95f98286"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TJfDyg8LTGPPfKBZvuSSHvE875hPab6fRy",
+      "url": "https://traql.io/address/tron/TJfDyg8LTGPPfKBZvuSSHvE875hPab6fRy",
+      "tx_url": "https://tronscan.org/#/transaction/ab95d584210852b1b7594d82a9ad9916b7ecf4471123bed1b67590c1b57458c8"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TKGtdv2MJC7Cga6MU4HfttqfgKbCXbF6Du",
+      "url": "https://traql.io/address/tron/TKGtdv2MJC7Cga6MU4HfttqfgKbCXbF6Du",
+      "tx_url": "https://tronscan.org/#/transaction/f7122b2df723b4291728a2a559106147778217d2d5cbda3896be1852a1709e6d"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TLzXWW4wynoBbRbyN6SAkG8hzs3iDZoRUG",
+      "url": "https://traql.io/address/tron/TLzXWW4wynoBbRbyN6SAkG8hzs3iDZoRUG",
+      "tx_url": "https://tronscan.org/#/transaction/2689ccbc82b2daee489bc5f002bf59109748b725a1c74320487006232d1c712f"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TYfyx99eTNr9YqCvy8sruZLK9ikZHfrUZF",
+      "url": "https://traql.io/address/tron/TYfyx99eTNr9YqCvy8sruZLK9ikZHfrUZF",
+      "tx_url": "https://tronscan.org/#/transaction/546eda674d8d9a93fede86bf562d5f645391634dd87c177ab1a9c733d92474c2"
+    },
+    {
+      "date": "2026-12-16",
+      "network": "tron",
+      "address": "TZ9cy2GsyS25Na1y8jAEaW5dSSft5JQNNa",
+      "url": "https://traql.io/address/tron/TZ9cy2GsyS25Na1y8jAEaW5dSSft5JQNNa",
+      "tx_url": "https://tronscan.org/#/transaction/48160a2385df18cb9be47d2f0dead576d5c6e834db6edc22d9d8af8e145e7b0e"
+    },
     {
       "date": "2026-12-15",
       "network": "tron",
@@ -481,111 +586,6 @@
       "address": "TKUhY5q3hy3sjTD6aBEpjaG42NH3LFq1Lo",
       "url": "https://traql.io/address/tron/TKUhY5q3hy3sjTD6aBEpjaG42NH3LFq1Lo",
       "tx_url": "https://tronscan.org/#/transaction/2a7becb8721289d01a15dbb09a1ae8ce3484b7f5ad467ba9116d286f5f17e878"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TKYH4vYqgLjhcoD8kjcs1tggzy4U94wzFG",
-      "url": "https://traql.io/address/tron/TKYH4vYqgLjhcoD8kjcs1tggzy4U94wzFG",
-      "tx_url": "https://tronscan.org/#/transaction/fd8a1c7d7db3f19b1f3b6866187cce40ad94de690a3be4c02db75925a198ee21"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TKszM8AE5PmQJzVYq5DfrapBSsxoqEa127",
-      "url": "https://traql.io/address/tron/TKszM8AE5PmQJzVYq5DfrapBSsxoqEa127",
-      "tx_url": "https://tronscan.org/#/transaction/5d5aed319941d5ae13b2b05d4129b9e9f358ff1b337485848e279769ac5de780"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TSB1vkwdkvRaQEGta9ff2bnhaaKHP96TbE",
-      "url": "https://traql.io/address/tron/TSB1vkwdkvRaQEGta9ff2bnhaaKHP96TbE",
-      "tx_url": "https://tronscan.org/#/transaction/0cc83775f6d74fe479ac29a0f658090762c58c6cdb92c963ea47b5e716f8b5fa"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TTR79zdNZdz7iahTzbgrvTWVD6bAMuLDq5",
-      "url": "https://traql.io/address/tron/TTR79zdNZdz7iahTzbgrvTWVD6bAMuLDq5",
-      "tx_url": "https://tronscan.org/#/transaction/c1174268cb3f75cca032d7154d94c099d52142427344689674978d066e19a9af"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TTeUL8ScKYe7j2nsjDnV3hsSXze38Pbedv",
-      "url": "https://traql.io/address/tron/TTeUL8ScKYe7j2nsjDnV3hsSXze38Pbedv",
-      "tx_url": "https://tronscan.org/#/transaction/c5f3457b5bd05d3db2a424c09478e2ed3e0bea3f57770526bb8d95aa4d4b4d09"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TUhkUmzof6JH13bjdAj5CxKa1rELKMj1H3",
-      "url": "https://traql.io/address/tron/TUhkUmzof6JH13bjdAj5CxKa1rELKMj1H3",
-      "tx_url": "https://tronscan.org/#/transaction/d7def9ae61eae3eb189e784427e6360e4b27d9cf917975a84fefcb3b88e0ada5"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TWNyngzaSfs8MnWRsA8GrWfKPDw9Zj1JEm",
-      "url": "https://traql.io/address/tron/TWNyngzaSfs8MnWRsA8GrWfKPDw9Zj1JEm",
-      "tx_url": "https://tronscan.org/#/transaction/8f8620589ba718dccf78b67e4bf41ff3f56c5e9dc3579d3f064b8f1aa9d06a29"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TWW7ZZMgTPZaXzZf4jag7ctF2w2NEnj6bL",
-      "url": "https://traql.io/address/tron/TWW7ZZMgTPZaXzZf4jag7ctF2w2NEnj6bL",
-      "tx_url": "https://tronscan.org/#/transaction/d39fd97d080187bdd407860c9c44a1e7ba88c8439d4a79df28551e7dddc5ccdd"
-    },
-    {
-      "date": "2026-12-11",
-      "network": "tron",
-      "address": "TYCFZS6aTt7YqQ569LyGKRiXjLZXAWVu22",
-      "url": "https://traql.io/address/tron/TYCFZS6aTt7YqQ569LyGKRiXjLZXAWVu22",
-      "tx_url": "https://tronscan.org/#/transaction/88a1366ea5bb8ce9abeb3c4343c2b072765e83e38794629dd5c63e459c760c8f"
-    },
-    {
-      "date": "2026-12-10",
-      "network": "ethereum",
-      "address": "0x3c2074874bd33f1f21f15a6315a009ac2f92b536",
-      "url": "https://traql.io/address/ethereum/0x3c2074874bd33f1f21f15a6315a009ac2f92b536",
-      "tx_url": "https://etherscan.io/tx/0xafea633e36a890bcb66bc3ad032f2869692c43f59d578a488e9b4d52cec301a7"
-    },
-    {
-      "date": "2026-12-10",
-      "network": "tron",
-      "address": "TA1LAT7eJM4XhUqZKJPpccSSNejn4pyYgo",
-      "url": "https://traql.io/address/tron/TA1LAT7eJM4XhUqZKJPpccSSNejn4pyYgo",
-      "tx_url": "https://tronscan.org/#/transaction/52a4aa4f04f76ba7ae31923d48e4018512cba0477dda269c426ddeb59a8ec408"
-    },
-    {
-      "date": "2026-12-10",
-      "network": "tron",
-      "address": "TAXseBPWbZiYB5CYS6U3EQMYhSbjxkUjo8",
-      "url": "https://traql.io/address/tron/TAXseBPWbZiYB5CYS6U3EQMYhSbjxkUjo8",
-      "tx_url": "https://tronscan.org/#/transaction/837518d6889eaed818b849924690617cca29c3e963c5f7fe1de7560bd93efc68"
-    },
-    {
-      "date": "2026-12-10",
-      "network": "tron",
-      "address": "TAXvSzJipgxpZYfVsLR4NLsbsK3jFabHyq",
-      "url": "https://traql.io/address/tron/TAXvSzJipgxpZYfVsLR4NLsbsK3jFabHyq",
-      "tx_url": "https://tronscan.org/#/transaction/4232a03b7a521ef1fc867d2451ed7abcdeebabc80e9d8e045ea1ba5b117c5ce8"
-    },
-    {
-      "date": "2026-12-10",
-      "network": "tron",
-      "address": "TC6WF9PVv4yGoNuJvABgrmhe9w7fSS4DUi",
-      "url": "https://traql.io/address/tron/TC6WF9PVv4yGoNuJvABgrmhe9w7fSS4DUi",
-      "tx_url": "https://tronscan.org/#/transaction/f47667d43d5f62d34cf86c1c3fbfbcc4b1e3b70c7ff45b55e3255915f0b08e2f"
-    },
-    {
-      "date": "2026-12-10",
-      "network": "tron",
-      "address": "TEDFMKXEnJ4WTDgGx3AyMzS4kPMaz1pZKf",
-      "url": "https://traql.io/address/tron/TEDFMKXEnJ4WTDgGx3AyMzS4kPMaz1pZKf",
-      "tx_url": "https://tronscan.org/#/transaction/c235a2acf86c9a24be5680e439e44a623af92e15b9173e52159ccf39757fecf5"
     }
   ],
   "recently_unfrozen": [
