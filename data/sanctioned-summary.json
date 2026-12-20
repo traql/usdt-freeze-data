@@ -2,7 +2,7 @@
   "name": "Sanctioned cryptocurrency addresses (OFAC SDN, UK Sanctions List, EU FSF)",
   "url": "https://traql.io/sanctioned-crypto-addresses",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "total_addresses": 1153,
   "entities_count": 120,
   "by_list": {
