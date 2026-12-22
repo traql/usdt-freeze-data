@@ -19,18 +19,18 @@ Maintained by **[traql](https://traql.io)** — an independent crypto address an
 ## Latest Snapshot
 
 <!-- SNAPSHOT:START -->
-### Tether USDT Freezes (as of `2026-12-21`)
+### Tether USDT Freezes (as of `2026-12-22`)
 
 | Metric | Count |
 |---|---:|
-| Active frozen USDT addresses | **11,660** |
-| Frozen on TRON (TRC-20) | 8,695 |
+| Active frozen USDT addresses | **11,677** |
+| Frozen on TRON (TRC-20) | 8,712 |
 | Frozen on Ethereum (ERC-20) | 2,965 |
-| New freezes (last 30 days) | 492 |
-| New freezes (current month) | 298 |
-| Total removed from blacklist (unfrozen) | 91 |
+| New freezes (last 30 days) | 507 |
+| New freezes (current month) | 316 |
+| Total removed from blacklist (unfrozen) | 92 |
 
-### Sanctioned Crypto Addresses (as of `2026-12-21`)
+### Sanctioned Crypto Addresses (as of `2026-12-22`)
 
 | Metric | Count |
 |---|---:|
