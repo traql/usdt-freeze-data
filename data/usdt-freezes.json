@@ -2,15 +2,21 @@
   "name": "USDT addresses frozen by Tether (TRON and Ethereum)",
   "url": "https://traql.io/usdt-freeze-tracker",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "tracking_start": "2026-07-05",
-  "active_total": 11700,
-  "active_tron": 8732,
-  "active_ethereum": 2968,
-  "new_last_30_days": 506,
-  "new_current_month": 339,
+  "active_total": 11704,
+  "active_tron": 8735,
+  "active_ethereum": 2969,
+  "new_last_30_days": 500,
+  "new_current_month": 343,
   "unfrozen_total": 92,
   "daily_30d": [
+    {
+      "date": "2026-12-24",
+      "tron": 3,
+      "ethereum": 1,
+      "total": 4
+    },
     {
       "date": "2026-12-23",
       "tron": 20,
@@ -184,20 +190,14 @@
       "tron": 19,
       "ethereum": 3,
       "total": 22
-    },
-    {
-      "date": "2026-11-24",
-      "tron": 9,
-      "ethereum": 1,
-      "total": 10
     }
   ],
   "monthly": [
     {
       "month": "2026-12",
-      "tron": 272,
-      "ethereum": 67,
-      "total": 339
+      "tron": 275,
+      "ethereum": 68,
+      "total": 343
     },
     {
       "month": "2026-11",
@@ -237,6 +237,34 @@
     }
   ],
   "latest_freezes": [
+    {
+      "date": "2026-12-24",
+      "network": "ethereum",
+      "address": "0x0c61d34535006ff24da6af973c0fdddfa61a895d",
+      "url": "https://traql.io/address/ethereum/0x0c61d34535006ff24da6af973c0fdddfa61a895d",
+      "tx_url": "https://etherscan.io/tx/0xf69f449f4340b15bb4a858414bffff107a90e14906a565b4882552bb24ab9084"
+    },
+    {
+      "date": "2026-12-24",
+      "network": "tron",
+      "address": "TFEKnpdLw9V1no7aXEJCy8oufKPkkMTnPq",
+      "url": "https://traql.io/address/tron/TFEKnpdLw9V1no7aXEJCy8oufKPkkMTnPq",
+      "tx_url": "https://tronscan.org/#/transaction/63c04c67d46aad87253f9e4edd9e3d89730a38a23b500f16b77994209b537b50"
+    },
+    {
+      "date": "2026-12-24",
+      "network": "tron",
+      "address": "TPFYYie9Z4G4VGcx5dvcLkS6uVvt1U2bfZ",
+      "url": "https://traql.io/address/tron/TPFYYie9Z4G4VGcx5dvcLkS6uVvt1U2bfZ",
+      "tx_url": "https://tronscan.org/#/transaction/8367362e7bc5da2cc8f41414cdb3541b067414d83c4f2deffcdf09da9649940b"
+    },
+    {
+      "date": "2026-12-24",
+      "network": "tron",
+      "address": "TWh5CLZ2TWXhRnkKycnxBZDfPg5iPB65E9",
+      "url": "https://traql.io/address/tron/TWh5CLZ2TWXhRnkKycnxBZDfPg5iPB65E9",
+      "tx_url": "https://tronscan.org/#/transaction/04984df348abc2a31579ef2438cfe7f45c85660d7d83cf32efd5e8033186b63c"
+    },
     {
       "date": "2026-12-23",
       "network": "ethereum",
@@ -558,34 +586,6 @@
       "address": "0xf31e354d7a5ec74d3bee994fdc83b42673384852",
       "url": "https://traql.io/address/ethereum/0xf31e354d7a5ec74d3bee994fdc83b42673384852",
       "tx_url": "https://etherscan.io/tx/0x658265a888697d49d4671c54996465e7102cf23c2aafeed5b320079976d5adaf"
-    },
-    {
-      "date": "2026-12-19",
-      "network": "tron",
-      "address": "TBURXV4ArwMFDb5RiFjedMiMHhYv2cHjcQ",
-      "url": "https://traql.io/address/tron/TBURXV4ArwMFDb5RiFjedMiMHhYv2cHjcQ",
-      "tx_url": "https://tronscan.org/#/transaction/253adfbb9e83160e106cf5026a72399f20c86e6c19f0c69958a790dd12a929c6"
-    },
-    {
-      "date": "2026-12-19",
-      "network": "tron",
-      "address": "TBoe2yvExdf84BFtTmstohpcK9igu3T2Sa",
-      "url": "https://traql.io/address/tron/TBoe2yvExdf84BFtTmstohpcK9igu3T2Sa",
-      "tx_url": "https://tronscan.org/#/transaction/a39cca820228dd4acc76fb91ca672d2c54acbd3682637a0da4f237458dad9765"
-    },
-    {
-      "date": "2026-12-19",
-      "network": "tron",
-      "address": "TDHqYGhuhjtoRLPnB32Sv6b1SNzyFkFfQ7",
-      "url": "https://traql.io/address/tron/TDHqYGhuhjtoRLPnB32Sv6b1SNzyFkFfQ7",
-      "tx_url": "https://tronscan.org/#/transaction/012f101ec61c8f6cb08e0ddeb92a30800a05b0bb16b80a79614c842ee9f140e7"
-    },
-    {
-      "date": "2026-12-19",
-      "network": "tron",
-      "address": "TE2doK3KBe35cpkLaXkfMViFd4yKQMSuGu",
-      "url": "https://traql.io/address/tron/TE2doK3KBe35cpkLaXkfMViFd4yKQMSuGu",
-      "tx_url": "https://tronscan.org/#/transaction/7890627878039a02453ac4b8a07e58b8381a928280db71d9fbe97a816855f0bb"
     }
   ],
   "recently_unfrozen": [
