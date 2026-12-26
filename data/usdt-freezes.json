@@ -2,15 +2,21 @@
   "name": "USDT addresses frozen by Tether (TRON and Ethereum)",
   "url": "https://traql.io/usdt-freeze-tracker",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "tracking_start": "2026-07-05",
   "active_total": 11713,
   "active_tron": 8743,
   "active_ethereum": 2970,
-  "new_last_30_days": 487,
+  "new_last_30_days": 475,
   "new_current_month": 352,
   "unfrozen_total": 92,
   "daily_30d": [
+    {
+      "date": "2026-12-26",
+      "tron": 0,
+      "ethereum": 0,
+      "total": 0
+    },
     {
       "date": "2026-12-25",
       "tron": 8,
@@ -184,12 +190,6 @@
       "tron": 22,
       "ethereum": 6,
       "total": 28
-    },
-    {
-      "date": "2026-11-26",
-      "tron": 11,
-      "ethereum": 1,
-      "total": 12
     }
   ],
   "monthly": [
