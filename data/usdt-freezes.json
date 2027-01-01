@@ -2,15 +2,21 @@
   "name": "USDT addresses frozen by Tether (TRON and Ethereum)",
   "url": "https://traql.io/usdt-freeze-tracker",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "tracking_start": "2026-07-05",
-  "active_total": 11746,
-  "active_tron": 8774,
+  "active_total": 11748,
+  "active_tron": 8776,
   "active_ethereum": 2972,
-  "new_last_30_days": 379,
-  "new_current_month": 385,
-  "unfrozen_total": 92,
+  "new_last_30_days": 372,
+  "new_current_month": 3,
+  "unfrozen_total": 93,
   "daily_30d": [
+    {
+      "date": "2027-01-01",
+      "tron": 3,
+      "ethereum": 0,
+      "total": 3
+    },
     {
       "date": "2026-12-31",
       "tron": 1,
@@ -184,15 +190,15 @@
       "tron": 7,
       "ethereum": 0,
       "total": 7
-    },
-    {
-      "date": "2026-12-02",
-      "tron": 9,
-      "ethereum": 1,
-      "total": 10
     }
   ],
   "monthly": [
+    {
+      "month": "2027-01",
+      "tron": 3,
+      "ethereum": 0,
+      "total": 3
+    },
     {
       "month": "2026-12",
       "tron": 314,
@@ -237,6 +243,27 @@
     }
   ],
   "latest_freezes": [
+    {
+      "date": "2027-01-01",
+      "network": "tron",
+      "address": "TXLhy8Ra7Gfk9Uke4Ef5ePrmgNAyzdwJZU",
+      "url": "https://traql.io/address/tron/TXLhy8Ra7Gfk9Uke4Ef5ePrmgNAyzdwJZU",
+      "tx_url": "https://tronscan.org/#/transaction/4d8d6e678958ab21e982969de8b7e95a268c5988d6d8ebad61f9514b2e1236be"
+    },
+    {
+      "date": "2027-01-01",
+      "network": "tron",
+      "address": "TXSp8UTdJQpsRq748Yy43UFqeRj84MRTfE",
+      "url": "https://traql.io/address/tron/TXSp8UTdJQpsRq748Yy43UFqeRj84MRTfE",
+      "tx_url": "https://tronscan.org/#/transaction/f82bed2d7b00cb2bb182e9fba2bd2d16a62af8694cfbe0cdfccf168182e138cc"
+    },
+    {
+      "date": "2027-01-01",
+      "network": "tron",
+      "address": "TXac5FMiEL1SBpx7GeamtBaCKLUAHMsYvX",
+      "url": "https://traql.io/address/tron/TXac5FMiEL1SBpx7GeamtBaCKLUAHMsYvX",
+      "tx_url": "https://tronscan.org/#/transaction/e760912ee85b3333c297773390a9f0f30d23a105842422ea96b561a7de04df61"
+    },
     {
       "date": "2026-12-31",
       "network": "tron",
@@ -565,30 +592,15 @@
       "address": "0x484b68196b6d687d8fecfcf48b36fa1a8a7ad526",
       "url": "https://traql.io/address/ethereum/0x484b68196b6d687d8fecfcf48b36fa1a8a7ad526",
       "tx_url": "https://etherscan.io/tx/0xbeba7216c9300fb9547ff649ceb51d9ffbe7aac098ef83978ae3b927339a586a"
-    },
-    {
-      "date": "2026-12-23",
-      "network": "ethereum",
-      "address": "0x4ccfd697110444868e5c4a0bdc14b6e668cbd06d",
-      "url": "https://traql.io/address/ethereum/0x4ccfd697110444868e5c4a0bdc14b6e668cbd06d",
-      "tx_url": "https://etherscan.io/tx/0xed6d6766fed3bd927191610d8f60466b6c314219a880bff728683a77ddb3ede7"
-    },
-    {
-      "date": "2026-12-23",
-      "network": "ethereum",
-      "address": "0xcb1de8312df58e2982e89d35ab6c104e4b47dfff",
-      "url": "https://traql.io/address/ethereum/0xcb1de8312df58e2982e89d35ab6c104e4b47dfff",
-      "tx_url": "https://etherscan.io/tx/0xf55a6ef2938f6b00cf95e692e228f9e71b118aeb8608c95aff395e7f617b58b7"
-    },
-    {
-      "date": "2026-12-23",
-      "network": "tron",
-      "address": "TB1GGC6JVDLphCnp2ijuntjVLhPEwwCZhZ",
-      "url": "https://traql.io/address/tron/TB1GGC6JVDLphCnp2ijuntjVLhPEwwCZhZ",
-      "tx_url": "https://tronscan.org/#/transaction/941399d5e1246cfac9c05d1bf3325ba29095cac1169692202732e1183de93c13"
     }
   ],
   "recently_unfrozen": [
+    {
+      "date": "2027-01-01",
+      "network": "tron",
+      "address": "THvPCrsu2BwF3NRywFYhTu9Wsfwr59cQmo",
+      "url": "https://traql.io/address/tron/THvPCrsu2BwF3NRywFYhTu9Wsfwr59cQmo"
+    },
     {
       "date": "2026-12-22",
       "network": "ethereum",
@@ -702,12 +714,6 @@
       "network": "tron",
       "address": "TZ5AwxrieGGBivxj2t2p5ttcgYAcSg9GXe",
       "url": "https://traql.io/address/tron/TZ5AwxrieGGBivxj2t2p5ttcgYAcSg9GXe"
-    },
-    {
-      "date": "2026-11-14",
-      "network": "tron",
-      "address": "TCe9CjSScVDhaTjQm81yGAEhqqU8Wcmqq1",
-      "url": "https://traql.io/address/tron/TCe9CjSScVDhaTjQm81yGAEhqqU8Wcmqq1"
     }
   ]
 }
