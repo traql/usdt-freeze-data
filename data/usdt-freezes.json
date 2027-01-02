@@ -2,15 +2,21 @@
   "name": "USDT addresses frozen by Tether (TRON and Ethereum)",
   "url": "https://traql.io/usdt-freeze-tracker",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "tracking_start": "2026-07-05",
-  "active_total": 11748,
-  "active_tron": 8776,
-  "active_ethereum": 2972,
-  "new_last_30_days": 372,
-  "new_current_month": 3,
+  "active_total": 11752,
+  "active_tron": 8779,
+  "active_ethereum": 2973,
+  "new_last_30_days": 369,
+  "new_current_month": 7,
   "unfrozen_total": 93,
   "daily_30d": [
+    {
+      "date": "2027-01-02",
+      "tron": 3,
+      "ethereum": 1,
+      "total": 4
+    },
     {
       "date": "2027-01-01",
       "tron": 3,
@@ -184,20 +190,14 @@
       "tron": 36,
       "ethereum": 1,
       "total": 37
-    },
-    {
-      "date": "2026-12-03",
-      "tron": 7,
-      "ethereum": 0,
-      "total": 7
     }
   ],
   "monthly": [
     {
       "month": "2027-01",
-      "tron": 3,
-      "ethereum": 0,
-      "total": 3
+      "tron": 6,
+      "ethereum": 1,
+      "total": 7
     },
     {
       "month": "2026-12",
@@ -243,6 +243,34 @@
     }
   ],
   "latest_freezes": [
+    {
+      "date": "2027-01-02",
+      "network": "ethereum",
+      "address": "0x7b7562e75aa7ac5bc6e629c02bfef1b7552b2542",
+      "url": "https://traql.io/address/ethereum/0x7b7562e75aa7ac5bc6e629c02bfef1b7552b2542",
+      "tx_url": "https://etherscan.io/tx/0x9f3d4a68b8230561fb1366070d6c025ec7c21d28869b808b8cc821150f534e89"
+    },
+    {
+      "date": "2027-01-02",
+      "network": "tron",
+      "address": "TFM3z5sLK41qp3fYb63sBdXF8cEEDD2H2T",
+      "url": "https://traql.io/address/tron/TFM3z5sLK41qp3fYb63sBdXF8cEEDD2H2T",
+      "tx_url": "https://tronscan.org/#/transaction/fd719c5f2ae3657b5bd0a7a92bb5d28f75d668726d3cc58a7941a1cf03c6b016"
+    },
+    {
+      "date": "2027-01-02",
+      "network": "tron",
+      "address": "TSPbutzuA7owo1nWsGhTbs3WAUqJviXao1",
+      "url": "https://traql.io/address/tron/TSPbutzuA7owo1nWsGhTbs3WAUqJviXao1",
+      "tx_url": "https://tronscan.org/#/transaction/e3e8cf99376e31cb3f67e654ce7f36663f24940f9b79dd03da49cef9e85108eb"
+    },
+    {
+      "date": "2027-01-02",
+      "network": "tron",
+      "address": "TW8McAHMowuH4URfzUHX56K5uQEkeBnAKY",
+      "url": "https://traql.io/address/tron/TW8McAHMowuH4URfzUHX56K5uQEkeBnAKY",
+      "tx_url": "https://tronscan.org/#/transaction/70a626c95317fb279f5cb34182b7b6081386fef0da5ec73f9c389c661754e21a"
+    },
     {
       "date": "2027-01-01",
       "network": "tron",
@@ -564,34 +592,6 @@
       "address": "0x0c61d34535006ff24da6af973c0fdddfa61a895d",
       "url": "https://traql.io/address/ethereum/0x0c61d34535006ff24da6af973c0fdddfa61a895d",
       "tx_url": "https://etherscan.io/tx/0xf69f449f4340b15bb4a858414bffff107a90e14906a565b4882552bb24ab9084"
-    },
-    {
-      "date": "2026-12-24",
-      "network": "tron",
-      "address": "TFEKnpdLw9V1no7aXEJCy8oufKPkkMTnPq",
-      "url": "https://traql.io/address/tron/TFEKnpdLw9V1no7aXEJCy8oufKPkkMTnPq",
-      "tx_url": "https://tronscan.org/#/transaction/63c04c67d46aad87253f9e4edd9e3d89730a38a23b500f16b77994209b537b50"
-    },
-    {
-      "date": "2026-12-24",
-      "network": "tron",
-      "address": "TPFYYie9Z4G4VGcx5dvcLkS6uVvt1U2bfZ",
-      "url": "https://traql.io/address/tron/TPFYYie9Z4G4VGcx5dvcLkS6uVvt1U2bfZ",
-      "tx_url": "https://tronscan.org/#/transaction/8367362e7bc5da2cc8f41414cdb3541b067414d83c4f2deffcdf09da9649940b"
-    },
-    {
-      "date": "2026-12-24",
-      "network": "tron",
-      "address": "TWh5CLZ2TWXhRnkKycnxBZDfPg5iPB65E9",
-      "url": "https://traql.io/address/tron/TWh5CLZ2TWXhRnkKycnxBZDfPg5iPB65E9",
-      "tx_url": "https://tronscan.org/#/transaction/04984df348abc2a31579ef2438cfe7f45c85660d7d83cf32efd5e8033186b63c"
-    },
-    {
-      "date": "2026-12-23",
-      "network": "ethereum",
-      "address": "0x484b68196b6d687d8fecfcf48b36fa1a8a7ad526",
-      "url": "https://traql.io/address/ethereum/0x484b68196b6d687d8fecfcf48b36fa1a8a7ad526",
-      "tx_url": "https://etherscan.io/tx/0xbeba7216c9300fb9547ff649ceb51d9ffbe7aac098ef83978ae3b927339a586a"
     }
   ],
   "recently_unfrozen": [
